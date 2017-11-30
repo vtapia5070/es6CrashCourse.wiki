@@ -1,5 +1,5 @@
 Welcome to the es6CrashCourse wiki!
-You can find individual topics in the sidebar. Withing the topics, you will find tutorials, how-to guides, explanation and technical reference.
+You can find individual topics in the sidebar. Within the topics, you will find tutorials, how-to guides, explanation and technical reference.
 
 Referenced other Wikis for this layout:
 * [Github](https://help.github.com/articles/about-github-wikis/)
