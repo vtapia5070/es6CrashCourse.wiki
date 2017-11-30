@@ -7,4 +7,4 @@
   * [Config-dev.php](https://github.com/vtapia5070/es6CrashCourse/wiki/Technical-Reference#config-devphp)
 * [Explainations](https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations)
   * [Config-dev Explaination](https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations#config-dev-explaination) 
-  * [Cake Php Request Cycle] (https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations#cake-php-mvc)
+  * [Cake Php Request Cycle](https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations#cake-php-mvc)
