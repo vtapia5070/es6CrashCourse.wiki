@@ -1,10 +1,10 @@
-* Home 
-* Tutorials
-  * [Cake Php Tutorial](https://book.cakephp.org/2.0/en/tutorials-and-examples/blog/blog.html)
-* How To
-  * [Initialize Submodule] (https://github.com/vtapia5070/es6CrashCourse/wiki/Initialize-Submodule)
-* Reference Guides
-  * [Config-dev.php] 
-* Explainations
-  * [Cake Php Request Cycle] (https://book.cakephp.org/2.0/en/cakephp-overview/understanding-model-view-controller.html)
-  * [Cake Php MVC] ()
+* [Home](https://github.com/vtapia5070/es6CrashCourse/wiki)
+* [Tutorials](https://github.com/vtapia5070/es6CrashCourse/wiki/Tutorials)
+  * [Cake Php Tutorial](https://github.com/vtapia5070/es6CrashCourse/wiki/Tutorials#cake-php-tutorial)
+* [How To](https://github.com/vtapia5070/es6CrashCourse/wiki/How-To)
+  * [Initialize Submodule](https://github.com/vtapia5070/es6CrashCourse/wiki/How-To#how-to-initialize-submodules)
+* [Technical Reference](https://github.com/vtapia5070/es6CrashCourse/wiki/Technical-Reference)
+  * [Config-dev.php](https://github.com/vtapia5070/es6CrashCourse/wiki/Technical-Reference#config-devphp)
+* [Explainations](https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations)
+  * [Config-dev Explaination](https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations#config-dev-explaination) 
+  * [Cake Php Request Cycle] (https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations#cake-php-mvc)
