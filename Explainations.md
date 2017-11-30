@@ -1,5 +1,6 @@
 ## Contents
-1. [Config-dev Explainatio](https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations#config-dev-explaination)
+1. [Config-dev Explaination](https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations#config-dev-explaination)
+2. [Cake Php Request Lifecycle](https://github.com/vtapia5070/es6CrashCourse/wiki/Explainations#cake-php-mvc)
 
 ## Config-dev Explaination
 * `$devHost`
